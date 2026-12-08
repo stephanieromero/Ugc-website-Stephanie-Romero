@@ -1,0 +1,420 @@
+{
+  "site": {
+    "brandName": "Stephanie Romero",
+    "brandTitle": "UGC CREATOR",
+    "contactEmail": "stete.vlog@hotmail.com",
+    "instagramUrl": "https://www.instagram.com/steteromero/?hl=en",
+    "instagramUsername": "@steteromero",
+    "tiktokUrl": "https://www.tiktok.com/@_steromero",
+    "tiktokUsername": "@_steromero",
+    "navLinks": [
+      {
+        "id": "nav-portfolio",
+        "label": "PORTFOLIO",
+        "target": "work-section"
+      },
+      {
+        "id": "nav-about",
+        "label": "ABOUT",
+        "target": "about-section"
+      },
+      {
+        "id": "nav-services",
+        "label": "SERVICES",
+        "target": "services-section"
+      },
+      {
+        "id": "nav-contact",
+        "label": "CONTACT",
+        "target": "contact-footer"
+      }
+    ]
+  },
+  "seo": {
+    "metaTitle": "Stephanie Romero - UGC Creator",
+    "metaDescription": "Authentic, relatable, and engaging UGC creator portfolio hero showcasing high-quality content that brings brands to life.",
+    "ogTitle": "Stephanie Romero - UGC Creator",
+    "ogDescription": "Authentic, relatable, and engaging UGC creator portfolio hero showcasing high-quality content that brings brands to life."
+  },
+  "hero": {
+    "tagline1": "AUTHENTIC",
+    "tagline2": "RELATABLE",
+    "tagline3": "ENGAGING",
+    "heading": "UGC CREATOR",
+    "description": "I create authentic, high-quality content that brings brands to life and builds real connections with people.",
+    "ctaButtonText": "LET'S WORK TOGETHER",
+    "portraitImage": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1791369596/IMG_9575.JPG.jpg",
+    "portraitAlt": "Stephanie Romero - UGC Content Creator"
+  },
+  "workedWith": {
+    "heading": "WORKED WITH",
+    "brands": [
+      {
+        "id": "birkenstock",
+        "name": "Birkenstock"
+      },
+      {
+        "id": "meals-on-me",
+        "name": "Meals on Me"
+      },
+      {
+        "id": "elite-eleven",
+        "name": "Elite Eleven Sporting"
+      },
+      {
+        "id": "aster-pharmacy",
+        "name": "Aster Pharmacy"
+      },
+      {
+        "id": "rair-oil",
+        "name": "Rair Oil"
+      },
+      {
+        "id": "nazih-cosmetics",
+        "name": "Nazih Cosmetics"
+      },
+      {
+        "id": "macadamia-arabia",
+        "name": "Macadamia Arabia"
+      },
+      {
+        "id": "dr-al-dental",
+        "name": "Dr Al Dental Clinic"
+      },
+      {
+        "id": "one-zaabeel",
+        "name": "One Za'abeel"
+      },
+      {
+        "id": "alkemy-salon",
+        "name": "Alkemy Salon"
+      },
+      {
+        "id": "andaliman",
+        "name": "Andaliman Restaurant"
+      }
+    ]
+  },
+  "portfolio": {
+    "badge": "MY PORTFOLIO",
+    "heading": "Explore My Work",
+    "tagline": "Real content. Real reactions. Real people.",
+    "viewAllButtonText": "VIEW ALL",
+    "showLessButtonText": "SHOW LESS",
+    "primaryItems": [
+      {
+        "id": "work-1",
+        "title": "Mauritius Sun & Hair Routine",
+        "brand": "Macadamia Professional",
+        "category": "Haircare & Travel",
+        "hasVideo": true,
+        "image": "/images/ugc_pink_cream_jar_1790693399534.jpg",
+        "videoUrl": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1790705687/Mauritius_sun_salty_air_Macadamia_hair_days_Between_long_flights_changing_time_zones_an.mp4",
+        "metrics": "840K Organic Views · 4.8% CTR",
+        "deliverable": "Hair Routine ",
+        "description": "Mauritius sun, salty air and Macadamia hair days: restorative haircare routine and everyday styling between long flights and changing time zones."
+      },
+      {
+        "id": "work-2",
+        "title": "High-Shine Glaze Lip Swatch",
+        "brand": "Nazih Cosmetics",
+        "category": "Cosmetics & Beauty",
+        "hasVideo": false,
+        "image": "/uploads/portfolio/img_3843-jpg-1790739078152-8e1pn0.webp",
+        "galleryImages": [
+          {
+            "id": "lip-1",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790698544/IMG_3843.JPG.jpg"
+          },
+          {
+            "id": "lip-2",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790698513/IMG_3849.JPG.jpg"
+          },
+          {
+            "id": "lip-3",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790698500/IMG_3851.JPG.jpg"
+          }
+        ],
+        "metrics": "1.4M Views · 14.2% Engagement",
+        "deliverable": "Close-Up Application & Wear-Test",
+        "description": "Luminous vanity tutorial capturing non-sticky finish, mirror-like gloss, and long-lasting hydration on clean bare lips."
+      },
+      {
+        "id": "work-3",
+        "title": "Caramel Macchiato Taste Test",
+        "brand": "Brew & Bean Specialty Coffee",
+        "category": "Food & Beverage",
+        "hasVideo": false,
+        "image": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790698064/IMG_0411.JPG.jpg",
+        "galleryImages": [
+          {
+            "id": "coffee-1",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790698064/IMG_0411.JPG.jpg"
+          },
+          {
+            "id": "coffee-2",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790698058/IMG_0410.JPG.jpg"
+          },
+          {
+            "id": "coffee-3",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790773540/Sun_Sea_Rair_Oil_%EF%B8%8F._rair.club_annienayyar_1.jpg"
+          }
+        ],
+        "metrics": "530K Views · High Saves",
+        "deliverable": "Lifestyle Morning Vlog & Sip Reaction",
+        "description": "Aesthetic morning routine integration capturing cold foam swirl, caramel drizzle, and authentic first-sip review in a sunlit plant-filled apartment."
+      },
+      {
+        "id": "work-4",
+        "title": "Minimalist Leather Sneaker Unboxing",
+        "brand": "Birkenstock Lifestyle",
+        "category": "Fashion & Footwear",
+        "hasVideo": true,
+        "image": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1791055723/IMG_7044.mov",
+        "videoUrl": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1791055723/IMG_7044.mov",
+        "metrics": "910K Views · 3.8x ROAS",
+        "deliverable": "Shoebox ASMR & Aesthetic Try-On",
+        "description": "Crisp tactile unboxing with satisfying paper crinkles, leather close-ups, and minimalist cozy room styling."
+      }
+    ],
+    "secondaryItems": [
+      {
+        "id": "work-5",
+        "title": "Daily Barrier Vitamin C Routine",
+        "brand": "Bioderma Middle East",
+        "category": "Skincare & Self-Care",
+        "hasVideo": true,
+        "image": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1790705673/The_Shoot_vs._The_Result._sportstyle_modeling_modeldubai_1.mp4",
+        "videoUrl": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1790705673/The_Shoot_vs._The_Result._sportstyle_modeling_modeldubai_1.mp4",
+        "metrics": "780K Views · 6.2% Save Rate",
+        "deliverable": "Dewy Morning Routine & Product Spotlight",
+        "description": "Relatable at-home skincare session with plush headband, serum dropper demonstration, and candid breakdown of brightening results."
+      },
+      {
+        "id": "work-6",
+        "title": "CHEF MADE MEALS",
+        "brand": "Meals on Me",
+        "category": "Food & Hospitality",
+        "hasVideo": true,
+        "image": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1790698105/IMG_0632.mov",
+        "videoUrl": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1790698105/IMG_0632.mov",
+        "metrics": "1.2M Views · 22K Shares",
+        "deliverable": "POV Vacation Vignette & Reel",
+        "description": "First-person poolside relaxation capturing sparkling turquoise waters, panoramic cabanas, and sun-kissed resort vibes."
+      },
+      {
+        "id": "work-7",
+        "title": "Heard of Shenzhen?",
+        "brand": "Elite Eleven Sporting",
+        "category": "Fitness & Apparel",
+        "hasVideo": true,
+        "image": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1790811239/seeemm.mp4",
+        "videoUrl": "https://res.cloudinary.com/r2yfrcqs/video/upload/v1790811239/seeemm.mp4",
+        "metrics": "1.1M Impressions · High Saves",
+        "deliverable": "Try-On Haul & Gym Vlog",
+        "description": "Squat-proof testing and styling routine showcasing compression fabric and modern athletic cut in natural daylight."
+      },
+      {
+        "id": "work-8",
+        "title": "Luxe Botanical Hair Ritual",
+        "brand": "Rair Oil",
+        "category": "Haircare & Wellness",
+        "hasVideo": false,
+        "image": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790775174/IMG_2636.JPG.jpg",
+        "galleryImages": [
+          {
+            "id": "rair-1",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790775174/IMG_2636.JPG.jpg"
+          },
+          {
+            "id": "rair-2",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790775180/IMG_2603.JPG.jpg"
+          },
+          {
+            "id": "rair-3",
+            "url": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790775534/P1_1.jpg"
+          }
+        ],
+        "metrics": "E-Commerce Hero Asset",
+        "deliverable": "Studio Product Photography",
+        "description": "Warm marble vanity flatlay celebrating minimalist bottle silhouettes, amber tones, and botanical ingredient purity."
+      }
+    ]
+  },
+  "services": {
+    "heading": "WHAT I CREATE",
+    "items": [
+      {
+        "id": "product-ugc",
+        "title": "PRODUCT UGC",
+        "description": "Showcase your product in real life, naturally."
+      },
+      {
+        "id": "lifestyle-beauty",
+        "title": "LIFESTYLE & BEAUTY",
+        "description": "Everyday moments, real and relatable."
+      },
+      {
+        "id": "food-hospitality",
+        "title": "FOOD & HOSPITALITY",
+        "description": "Fresh, engaging content that feels authentic."
+      },
+      {
+        "id": "short-form-video",
+        "title": "SHORT-FORM VIDEO",
+        "description": "Hook, engage, convert. (UGC style)"
+      },
+      {
+        "id": "photography",
+        "title": "PHOTOGRAPHY",
+        "description": "Clean, natural and on-brand visuals."
+      }
+    ]
+  },
+  "about": {
+    "badge": "ABOUT ME",
+    "heading": "STEPHANIE ROMERO",
+    "portraitImage": "https://res.cloudinary.com/r2yfrcqs/image/upload/v1790697124/IMG_9568.JPG.jpg",
+    "portraitAlt": "Stephanie Romero - UGC Content Creator",
+    "bio": "I'm a UGC creator with a passion for storytelling and a love for creating content that feels real, relatable and inspiring. I help brands connect with their audience through authentic visuals, honest experiences and a touch of everyday life.",
+    "stats": [
+      {
+        "id": "stat-brands",
+        "value": "10+",
+        "label": "BRANDS WORKED WITH"
+      },
+      {
+        "id": "stat-authentic",
+        "value": "100%",
+        "label": "AUTHENTIC CONTENT"
+      },
+      {
+        "id": "stat-creative",
+        "value": "CREATIVE",
+        "label": "& RELIABLE"
+      }
+    ]
+  },
+  "testimonials": {
+    "heading": "KIND WORDS",
+    "items": [
+      {
+        "id": "nazih-cosmetics",
+        "quote": "Stephanie’s content always feels so genuine and on-brand. She understands our audience and brings our products to life in the most natural way. Highly recommend!",
+        "author": "NAZIH COSMETICS",
+        "role": "Campaign & Influencer Team"
+      },
+      {
+        "id": "bioderma",
+        "quote": "Working with Stephanie was seamless from start to finish. Her skincare routine content drove exceptional engagement and authentic trust with our audience.",
+        "author": "BIODERMA",
+        "role": "Digital Marketing Lead"
+      },
+      {
+        "id": "birkenstock",
+        "quote": "The aesthetic quality and effortless lifestyle integration Stephanie delivered exceeded our expectations. Clean, elevated, and truly on-brand.",
+        "author": "BIRKENSTOCK",
+        "role": "Brand Partnerships"
+      },
+      {
+        "id": "one-zaabeel",
+        "quote": "Stephanie captured the architectural beauty and luxury dining experience of One Za’abeel effortlessly. Her visual storytelling is world-class.",
+        "author": "ONE ZA'ABEEL",
+        "role": "PR & Hospitality"
+      },
+      {
+        "id": "rituals",
+        "quote": "Her attention to detail, lighting, and genuine product passion resonated deeply with our community. A true professional and joy to collaborate with.",
+        "author": "RITUALS",
+        "role": "Social Content Manager"
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Let’s create something amazing.",
+    "ctaButtonText": "GET IN TOUCH",
+    "signature": "Stephanie Romero",
+    "subtitle": "UGC CREATOR"
+  },
+  "modals": {
+    "contactBadge": "Inquiry & Collaboration",
+    "contactTitle": "Let's Work Together",
+    "contactDescription": "Looking for high-converting TikToks, Instagram Reels, or paid ads? Send a brief or reach out directly.",
+    "contactSuccessTitle": "Message Received",
+    "contactSuccessMessage": "Thanks for reaching out! Stephanie typically responds within 24 business hours.",
+    "workBadge": "Portfolio Highlights",
+    "workTitle": "Selected Work & Impact",
+    "workDescription": "Content built for conversion across TikTok, Instagram Reels, and YouTube Shorts.",
+    "workStats": [
+      {
+        "id": "modal-stat-1",
+        "value": "50+",
+        "label": "Brand Collaborations"
+      },
+      {
+        "id": "modal-stat-2",
+        "value": "3.8M+",
+        "label": "Organic Impressions"
+      },
+      {
+        "id": "modal-stat-3",
+        "value": "4.2x",
+        "label": "Average Ad ROAS"
+      }
+    ],
+    "workCampaigns": [
+      {
+        "id": "camp-1",
+        "title": "Beauty & Skincare",
+        "description": "Texture shots, routine integration, problem-solution hooks",
+        "count": "18 Campaigns"
+      },
+      {
+        "id": "camp-2",
+        "title": "Wellness & Lifestyle",
+        "description": "Aesthetic morning routines, wellness unboxing, genuine reactions",
+        "count": "14 Campaigns"
+      },
+      {
+        "id": "camp-3",
+        "title": "Fashion & Accessories",
+        "description": "Try-on hauls, day-to-night styling, close-up detailing",
+        "count": "20 Campaigns"
+      }
+    ],
+    "workCtaText": "Request Full Portfolio",
+    "aboutBadge": "Creator Story",
+    "aboutTitle": "About Stephanie",
+    "aboutParagraph1": "Hi, I'm Stephanie! I specialize in creating scroll-stopping, authentic User Generated Content (UGC) designed to feel organic in feeds while converting viewers into loyal customers.",
+    "aboutParagraph2": "With a background in digital marketing and visual aesthetics, I bridge the gap between creative storytelling and performance metrics. Every piece is filmed in natural daylight with professional 4K audio/video gear to ensure your brand shines with genuine warmth.",
+    "aboutLocation": "Los Angeles, CA",
+    "aboutProduction": "4K 60fps & Studio Audio",
+    "aboutTurnaround": "5 - 7 Business Days",
+    "aboutFocus": "Beauty, Wellness, Tech, Fashion",
+    "aboutCtaText": "Connect with Stephanie",
+    "servicesBadge": "What I Offer",
+    "servicesTitle": "UGC Packages & Services",
+    "servicesDescription": "High-retention concepts customized to your ad account or organic channels.",
+    "servicesPackages": [
+      {
+        "id": "pkg-1",
+        "title": "Short-Form Video (9:16)",
+        "tag": "TikTok · Reels · Shorts",
+        "description": "Hook variations, direct-to-camera testimonial, problem/solution angles, voiceover, and trend integration."
+      },
+      {
+        "id": "pkg-2",
+        "title": "Paid Ad Licensing & Whitelisting",
+        "tag": "30/60/90 Day Rights",
+        "description": "Spark Ads authorization, creator handle whitelisting, and paid usage rights tailored to your budget."
+      },
+      {
+        "id": "pkg-3",
+        "title": "Raw Footage & Hook Testing",
+        "tag": "A/B Creative Strategy",
+        "description": "3 distinct opening hooks, alternate CTAs, and high-res B-roll clips for your in-house media team to edit."
+      }
+    ],
+    "servicesCtaText": "Get Custom Rate Card"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "siteName": "Stephanie Oliveira",
+  "vercelUrl": "https://stephanieoliveira.vercel.app",
+  "connected": true,
+  "contentPath": "src/data/siteContent.json",
+  "schemaPath": "src/data/adminSchema.json"
+}

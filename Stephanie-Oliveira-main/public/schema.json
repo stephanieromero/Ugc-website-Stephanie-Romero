@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "title": "Stephanie Romero Admin Schema",
+  "description": "Universal schema configuration for Valiant Admin.",
+  "sections": [
+    {
+      "id": "general",
+      "title": "General Information",
+      "description": "Core metadata and branding for this website",
+      "fields": [
+        {
+          "name": "siteTitle",
+          "label": "Site Title",
+          "type": "text",
+          "placeholder": "My Website",
+          "required": true
+        },
+        {
+          "name": "tagline",
+          "label": "Tagline",
+          "type": "text",
+          "placeholder": "Crafted with precision"
+        },
+        {
+          "name": "logo",
+          "label": "Logo Image",
+          "type": "image",
+          "placeholder": "/images/logo.png"
+        }
+      ]
+    }
+  ]
+}

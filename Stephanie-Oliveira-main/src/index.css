@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-script: 'Alex Brush', 'Great Vibes', cursive;
+  --font-editorial: 'Bodoni Moda', 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  --font-clean: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-script {
+  font-family: 'Alex Brush', 'Great Vibes', cursive;
+}
+
+.font-editorial {
+  font-family: 'Bodoni Moda', 'Playfair Display', 'Cormorant Garamond', Georgia, serif;
+  font-optical-sizing: auto;
+}
+
+.font-clean {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+html, body {
+  background-color: #FAF7F2;
+  color: #1E1D1B;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+@keyframes testimonials-marquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-testimonials-marquee {
+  display: flex;
+  width: max-content;
+  animation: testimonials-marquee 48s linear infinite;
+  will-change: transform;
+}
+
+.animate-testimonials-marquee.is-paused,
+.animate-testimonials-marquee:hover,
+.animate-testimonials-marquee:focus-within {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-testimonials-marquee {
+    animation: none;
+  }
+}
+

@@ -1,0 +1,674 @@
+{
+  "version": 1,
+  "sections": [
+    {
+      "id": "site",
+      "label": "Site & Branding",
+      "fields": [
+        {
+          "key": "brandName",
+          "label": "Brand / Creator Name",
+          "type": "text"
+        },
+        {
+          "key": "brandTitle",
+          "label": "Brand Title / Subtitle",
+          "type": "text"
+        },
+        {
+          "key": "contactEmail",
+          "label": "Contact Email Address",
+          "type": "email"
+        },
+        {
+          "key": "instagramUrl",
+          "label": "Instagram Profile URL",
+          "type": "url"
+        },
+        {
+          "key": "tiktokUrl",
+          "label": "TikTok Profile URL",
+          "type": "url"
+        },
+        {
+          "key": "navLinks",
+          "label": "Navigation Links",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Link ID",
+              "type": "text"
+            },
+            {
+              "key": "label",
+              "label": "Link Label",
+              "type": "text"
+            },
+            {
+              "key": "target",
+              "label": "Section Target ID",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seo",
+      "label": "SEO & Metadata",
+      "fields": [
+        {
+          "key": "metaTitle",
+          "label": "Page Title",
+          "type": "text"
+        },
+        {
+          "key": "metaDescription",
+          "label": "Meta Description",
+          "type": "textarea"
+        },
+        {
+          "key": "ogTitle",
+          "label": "OpenGraph Share Title",
+          "type": "text"
+        },
+        {
+          "key": "ogDescription",
+          "label": "OpenGraph Share Description",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "id": "hero",
+      "label": "Hero Section",
+      "fields": [
+        {
+          "key": "tagline1",
+          "label": "Tagline Pill 1",
+          "type": "text"
+        },
+        {
+          "key": "tagline2",
+          "label": "Tagline Pill 2",
+          "type": "text"
+        },
+        {
+          "key": "tagline3",
+          "label": "Tagline Pill 3",
+          "type": "text"
+        },
+        {
+          "key": "heading",
+          "label": "Hero Main Heading",
+          "type": "text"
+        },
+        {
+          "key": "description",
+          "label": "Hero Description",
+          "type": "textarea"
+        },
+        {
+          "key": "ctaButtonText",
+          "label": "Hero CTA Button Text",
+          "type": "text"
+        },
+        {
+          "key": "portraitImage",
+          "label": "Hero Creator Portrait",
+          "type": "image"
+        },
+        {
+          "key": "portraitAlt",
+          "label": "Portrait Image Alt Text",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "workedWith",
+      "label": "Worked With (Brands)",
+      "fields": [
+        {
+          "key": "heading",
+          "label": "Section Heading",
+          "type": "text"
+        },
+        {
+          "key": "brands",
+          "label": "Partner Brand Logos",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Brand ID",
+              "type": "text"
+            },
+            {
+              "key": "name",
+              "label": "Brand Name",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "portfolio",
+      "label": "Portfolio (Selected Work)",
+      "fields": [
+        {
+          "key": "badge",
+          "label": "Section Small Badge",
+          "type": "text"
+        },
+        {
+          "key": "heading",
+          "label": "Main Section Heading",
+          "type": "text"
+        },
+        {
+          "key": "tagline",
+          "label": "Section Tagline",
+          "type": "text"
+        },
+        {
+          "key": "viewAllButtonText",
+          "label": "View All Button Label",
+          "type": "text"
+        },
+        {
+          "key": "showLessButtonText",
+          "label": "Show Less Button Label",
+          "type": "text"
+        },
+        {
+          "key": "primaryItems",
+          "label": "Primary Showcase Projects",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Project ID",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "label": "Project Title",
+              "type": "text"
+            },
+            {
+              "key": "brand",
+              "label": "Brand Name",
+              "type": "text"
+            },
+            {
+              "key": "category",
+              "label": "Category Label",
+              "type": "text"
+            },
+            {
+              "key": "hasVideo",
+              "label": "Has Video Deliverable",
+              "type": "boolean"
+            },
+            {
+              "key": "image",
+              "label": "Card Cover Image",
+              "type": "image"
+            },
+            {
+              "key": "videoUrl",
+              "label": "Video Stream URL (optional)",
+              "type": "url"
+            },
+            {
+              "key": "galleryImages",
+              "label": "Slideshow Gallery Images",
+              "type": "array",
+              "fields": [
+                {
+                  "key": "id",
+                  "label": "Image ID",
+                  "type": "text"
+                },
+                {
+                  "key": "url",
+                  "label": "Image URL",
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "key": "metrics",
+              "label": "Performance Metrics",
+              "type": "text"
+            },
+            {
+              "key": "deliverable",
+              "label": "Deliverable Format",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "label": "Project Case Study Description",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "key": "secondaryItems",
+          "label": "Additional Portfolio Projects (View All)",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Project ID",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "label": "Project Title",
+              "type": "text"
+            },
+            {
+              "key": "brand",
+              "label": "Brand Name",
+              "type": "text"
+            },
+            {
+              "key": "category",
+              "label": "Category Label",
+              "type": "text"
+            },
+            {
+              "key": "hasVideo",
+              "label": "Has Video Deliverable",
+              "type": "boolean"
+            },
+            {
+              "key": "image",
+              "label": "Card Cover Image",
+              "type": "image"
+            },
+            {
+              "key": "galleryImages",
+              "label": "Slideshow Gallery Images",
+              "type": "array",
+              "fields": [
+                {
+                  "key": "id",
+                  "label": "Image ID",
+                  "type": "text"
+                },
+                {
+                  "key": "url",
+                  "label": "Image URL",
+                  "type": "image"
+                }
+              ]
+            },
+            {
+              "key": "metrics",
+              "label": "Performance Metrics",
+              "type": "text"
+            },
+            {
+              "key": "deliverable",
+              "label": "Deliverable Format",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "label": "Project Case Study Description",
+              "type": "textarea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "label": "Services (What I Create)",
+      "fields": [
+        {
+          "key": "heading",
+          "label": "Section Heading",
+          "type": "text"
+        },
+        {
+          "key": "items",
+          "label": "Service Offerings",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Service ID",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "label": "Service Title",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "label": "Service Description",
+              "type": "textarea"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "about",
+      "label": "About Me & Highlights",
+      "fields": [
+        {
+          "key": "badge",
+          "label": "Small Section Badge",
+          "type": "text"
+        },
+        {
+          "key": "heading",
+          "label": "Main Section Heading",
+          "type": "text"
+        },
+        {
+          "key": "portraitImage",
+          "label": "About Section Portrait",
+          "type": "image"
+        },
+        {
+          "key": "portraitAlt",
+          "label": "Portrait Image Alt Text",
+          "type": "text"
+        },
+        {
+          "key": "bio",
+          "label": "Biography Narrative",
+          "type": "textarea"
+        },
+        {
+          "key": "stats",
+          "label": "Key Creator Statistics",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Stat ID",
+              "type": "text"
+            },
+            {
+              "key": "value",
+              "label": "Metric Value",
+              "type": "text"
+            },
+            {
+              "key": "label",
+              "label": "Metric Label",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "testimonials",
+      "label": "Testimonials (Kind Words)",
+      "fields": [
+        {
+          "key": "heading",
+          "label": "Section Heading",
+          "type": "text"
+        },
+        {
+          "key": "items",
+          "label": "Client Testimonials",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Testimonial ID",
+              "type": "text"
+            },
+            {
+              "key": "quote",
+              "label": "Testimonial Quote",
+              "type": "textarea"
+            },
+            {
+              "key": "author",
+              "label": "Author / Brand Name",
+              "type": "text"
+            },
+            {
+              "key": "role",
+              "label": "Role / Title",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "footer",
+      "label": "Footer Section",
+      "fields": [
+        {
+          "key": "tagline",
+          "label": "Call To Action Tagline",
+          "type": "text"
+        },
+        {
+          "key": "ctaButtonText",
+          "label": "CTA Button Label",
+          "type": "text"
+        },
+        {
+          "key": "signature",
+          "label": "Signature Name",
+          "type": "text"
+        },
+        {
+          "key": "subtitle",
+          "label": "Footer Subtitle",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "id": "modals",
+      "label": "Interactive Popups & Modals",
+      "fields": [
+        {
+          "key": "contactBadge",
+          "label": "Contact Modal Badge",
+          "type": "text"
+        },
+        {
+          "key": "contactTitle",
+          "label": "Contact Modal Title",
+          "type": "text"
+        },
+        {
+          "key": "contactDescription",
+          "label": "Contact Modal Description",
+          "type": "textarea"
+        },
+        {
+          "key": "contactSuccessTitle",
+          "label": "Success State Title",
+          "type": "text"
+        },
+        {
+          "key": "contactSuccessMessage",
+          "label": "Success State Message",
+          "type": "textarea"
+        },
+        {
+          "key": "workBadge",
+          "label": "Work Modal Badge",
+          "type": "text"
+        },
+        {
+          "key": "workTitle",
+          "label": "Work Modal Title",
+          "type": "text"
+        },
+        {
+          "key": "workDescription",
+          "label": "Work Modal Description",
+          "type": "textarea"
+        },
+        {
+          "key": "workStats",
+          "label": "Work Modal Stats",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Stat ID",
+              "type": "text"
+            },
+            {
+              "key": "value",
+              "label": "Value",
+              "type": "text"
+            },
+            {
+              "key": "label",
+              "label": "Label",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "key": "workCampaigns",
+          "label": "Work Modal Campaign Breakdown",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Campaign ID",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "label": "Category Title",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "label": "Description",
+              "type": "text"
+            },
+            {
+              "key": "count",
+              "label": "Campaign Count",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "key": "workCtaText",
+          "label": "Work Modal CTA Button",
+          "type": "text"
+        },
+        {
+          "key": "aboutBadge",
+          "label": "About Modal Badge",
+          "type": "text"
+        },
+        {
+          "key": "aboutTitle",
+          "label": "About Modal Title",
+          "type": "text"
+        },
+        {
+          "key": "aboutParagraph1",
+          "label": "About Modal Paragraph 1",
+          "type": "textarea"
+        },
+        {
+          "key": "aboutParagraph2",
+          "label": "About Modal Paragraph 2",
+          "type": "textarea"
+        },
+        {
+          "key": "aboutLocation",
+          "label": "About Modal Location",
+          "type": "text"
+        },
+        {
+          "key": "aboutProduction",
+          "label": "About Modal Production Gear",
+          "type": "text"
+        },
+        {
+          "key": "aboutTurnaround",
+          "label": "About Modal Turnaround Time",
+          "type": "text"
+        },
+        {
+          "key": "aboutFocus",
+          "label": "About Modal Creative Focus",
+          "type": "text"
+        },
+        {
+          "key": "aboutCtaText",
+          "label": "About Modal CTA Button",
+          "type": "text"
+        },
+        {
+          "key": "servicesBadge",
+          "label": "Services Modal Badge",
+          "type": "text"
+        },
+        {
+          "key": "servicesTitle",
+          "label": "Services Modal Title",
+          "type": "text"
+        },
+        {
+          "key": "servicesDescription",
+          "label": "Services Modal Description",
+          "type": "textarea"
+        },
+        {
+          "key": "servicesPackages",
+          "label": "Service Packages",
+          "type": "array",
+          "fields": [
+            {
+              "key": "id",
+              "label": "Package ID",
+              "type": "text"
+            },
+            {
+              "key": "title",
+              "label": "Package Title",
+              "type": "text"
+            },
+            {
+              "key": "tag",
+              "label": "Channels Tag",
+              "type": "text"
+            },
+            {
+              "key": "description",
+              "label": "Package Description",
+              "type": "textarea"
+            }
+          ]
+        },
+        {
+          "key": "servicesCtaText",
+          "label": "Services Modal CTA Button",
+          "type": "text"
+        }
+      ]
+    }
+  ]
+}
